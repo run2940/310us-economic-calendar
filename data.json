@@ -1,573 +1,574 @@
 {
-  "updated_at": "2026-12-11T08:19:00+08:00",
-  "timezone": "Asia/Taipei",
-  "events": [
-    {
-      "date": "2026-12-01",
-      "time": "23:00",
-      "title": "ISM 製造業 PMI（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-01",
-      "time": "23:00",
-      "title": "JOLTS 職缺（10月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-02",
-      "time": "21:15",
-      "title": "ADP 全國就業報告（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-03",
-      "time": "21:30",
-      "title": "初領失業金人數（截至11月28日當週）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-03",
-      "time": "23:00",
-      "title": "ISM 服務業 PMI（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-04",
-      "time": "21:30",
-      "title": "非農就業報告（11月）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-04",
-      "time": "23:00",
-      "title": "密西根大學消費者信心指數初值（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-08",
-      "time": "21:30",
-      "title": "貿易餘額（10月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "03:00",
-      "title": "FOMC 利率決策",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "05:30",
-      "title": "博通 AVGO 財報（Q4 FY2026）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:30",
-      "title": "消費者物價指數 CPI（11月）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:30",
-      "title": "初領失業金人數（截至12月5日當週）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-11",
-      "time": "05:30",
-      "title": "好市多 COST 財報（Q1 FY2027）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-15",
-      "time": "05:30",
-      "title": "甲骨文 ORCL 財報（Q2 FY2027）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-15",
-      "time": "21:30",
-      "title": "生產者物價指數 PPI（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-16",
-      "time": "21:30",
-      "title": "零售銷售（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-16",
-      "time": "22:15",
-      "title": "工業生產（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:30",
-      "title": "進出口物價指數（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:30",
-      "title": "房屋開工與建築許可（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:30",
-      "title": "初領失業金人數（截至12月12日當週）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-18",
-      "time": "05:30",
-      "title": "美光 MU 財報（Q1 FY2027）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-18",
-      "time": "23:00",
-      "title": "密西根大學消費者信心指數終值（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-22",
-      "time": "23:00",
-      "title": "消費者信心指數（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "21:30",
-      "title": "PCE 物價指數／個人所得與支出（11月）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "21:30",
-      "title": "國內生產毛額 GDP（Q3 第三次估值）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "21:30",
-      "title": "耐久財訂單（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "23:00",
-      "title": "新屋銷售（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-24",
-      "time": "21:30",
-      "title": "初領失業金人數（截至12月19日當週）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "title": "FOMC 會議紀要",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2026-12-31",
-      "time": "21:30",
-      "title": "初領失業金人數（截至12月26日當週）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-05",
-      "time": "23:00",
-      "title": "JOLTS 職缺（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-05",
-      "time": "23:00",
-      "title": "ISM 製造業 PMI（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-07",
-      "time": "21:30",
-      "title": "初領失業金人數",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-07",
-      "time": "21:30",
-      "title": "貿易餘額（11月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-07",
-      "time": "23:00",
-      "title": "ISM 服務業 PMI（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-08",
-      "time": "21:30",
-      "title": "非農就業報告（12月）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-13",
-      "time": "21:30",
-      "title": "消費者物價指數 CPI（12月）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-14",
-      "time": "20:00",
-      "title": "摩根大通 JPM 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤前",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-14",
-      "time": "21:30",
-      "title": "初領失業金人數",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-14",
-      "time": "21:30",
-      "title": "生產者物價指數 PPI（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-15",
-      "time": "20:00",
-      "title": "美國銀行 BAC 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤前",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-15",
-      "time": "21:30",
-      "title": "零售銷售（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-15",
-      "time": "21:30",
-      "title": "進出口物價（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-20",
-      "time": "05:30",
-      "title": "Netflix NFLX 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-20",
-      "time": "21:30",
-      "title": "房屋開工與建築許可（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-21",
-      "time": "21:30",
-      "title": "初領失業金人數",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-22",
-      "time": "20:00",
-      "title": "寶僑 PG 財報（Q2 FY2027）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤前",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-26",
-      "time": "20:00",
-      "title": "聯合健康 UNH 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤前",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-26",
-      "time": "23:00",
-      "title": "消費者信心（1月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-27",
-      "time": "05:30",
-      "title": "Visa V 財報（Q1 FY2027）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-27",
-      "time": "21:30",
-      "title": "耐久財訂單（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-27",
-      "time": "23:00",
-      "title": "新屋銷售（12月）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-28",
-      "time": "03:00",
-      "title": "FOMC 利率決策",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-28",
-      "time": "05:30",
-      "title": "微軟 MSFT 財報（Q2 FY2027）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-28",
-      "time": "05:30",
-      "title": "Meta META 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-28",
-      "time": "05:30",
-      "title": "特斯拉 TSLA 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-28",
-      "time": "20:00",
-      "title": "萬事達卡 MA 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤前",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-28",
-      "time": "21:30",
-      "title": "初領失業金人數",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-28",
-      "time": "21:30",
-      "title": "國內生產毛額 GDP 初值（Q4）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-28",
-      "time": "21:30",
-      "title": "個人所得與支出 PCE（12月）",
-      "kind": "econ",
-      "star": true,
-      "session": "",
-      "estimated": false
-    },
-    {
-      "date": "2027-01-29",
-      "time": "05:30",
-      "title": "蘋果 AAPL 財報（Q1 FY2027）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤後",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-29",
-      "time": "20:00",
-      "title": "埃克森美孚 XOM 財報（Q4）",
-      "kind": "earn",
-      "star": false,
-      "session": "盤前",
-      "estimated": true
-    },
-    {
-      "date": "2027-01-29",
-      "time": "21:30",
-      "title": "就業成本指數 ECI（Q4）",
-      "kind": "econ",
-      "star": false,
-      "session": "",
-      "estimated": false
-    }
-  ]
+ "updated_at": "2026-12-11T17:24:00+08:00",
+ "timezone": "Asia/Taipei",
+ "events": [
+  {
+   "date": "2026-12-01",
+   "time": "23:00",
+   "title": "ISM 製造業 PMI（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-01",
+   "time": "23:00",
+   "title": "JOLTS 職缺（10月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-02",
+   "time": "21:15",
+   "title": "ADP 全國就業報告（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-03",
+   "time": "21:30",
+   "title": "初領失業金人數（截至11月28日當週）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-03",
+   "time": "23:00",
+   "title": "ISM 服務業 PMI（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-04",
+   "time": "21:30",
+   "title": "非農就業報告（11月）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-04",
+   "time": "23:00",
+   "title": "密西根大學消費者信心指數初值（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-08",
+   "time": "21:30",
+   "title": "貿易餘額（10月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "03:00",
+   "title": "FOMC 利率決策",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "05:30",
+   "title": "博通 AVGO 財報（Q4 FY2026）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:30",
+   "title": "消費者物價指數 CPI（11月）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:30",
+   "title": "初領失業金人數（截至12月5日當週）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-11",
+   "time": "05:30",
+   "title": "好市多 COST 財報（Q1 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "05:30",
+   "title": "甲骨文 ORCL 財報（Q2 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "21:30",
+   "title": "生產者物價指數 PPI（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "21:30",
+   "title": "零售銷售（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "22:15",
+   "title": "工業生產（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "21:30",
+   "title": "進出口物價指數（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "21:30",
+   "title": "房屋開工與建築許可（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "21:30",
+   "title": "初領失業金人數（截至12月12日當週）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "05:30",
+   "title": "美光 MU 財報（Q1 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "23:00",
+   "title": "密西根大學消費者信心指數終值（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "23:00",
+   "title": "消費者信心指數（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "21:30",
+   "title": "PCE 物價指數／個人所得與支出（11月）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "21:30",
+   "title": "國內生產毛額 GDP（Q3 第三次估值）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "21:30",
+   "title": "耐久財訂單（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "23:00",
+   "title": "新屋銷售（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-24",
+   "time": "21:30",
+   "title": "初領失業金人數（截至12月19日當週）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-31",
+   "time": "03:00",
+   "title": "FOMC 會議紀要",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-31",
+   "time": "21:30",
+   "title": "初領失業金人數（截至12月26日當週）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-05",
+   "time": "23:00",
+   "title": "JOLTS 職缺（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-05",
+   "time": "23:00",
+   "title": "ISM 製造業 PMI（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-07",
+   "time": "21:30",
+   "title": "初領失業金人數",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-07",
+   "time": "21:30",
+   "title": "貿易餘額（11月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-07",
+   "time": "23:00",
+   "title": "ISM 服務業 PMI（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-08",
+   "time": "21:30",
+   "title": "非農就業報告（12月）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-13",
+   "time": "21:30",
+   "title": "消費者物價指數 CPI（12月）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-14",
+   "time": "20:00",
+   "title": "摩根大通 JPM 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-14",
+   "time": "21:30",
+   "title": "初領失業金人數",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-14",
+   "time": "21:30",
+   "title": "生產者物價指數 PPI（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-15",
+   "time": "20:00",
+   "title": "美國銀行 BAC 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-15",
+   "time": "21:30",
+   "title": "零售銷售（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-15",
+   "time": "21:30",
+   "title": "進出口物價（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-20",
+   "time": "05:30",
+   "title": "Netflix NFLX 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-20",
+   "time": "21:30",
+   "title": "房屋開工與建築許可（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-21",
+   "time": "21:30",
+   "title": "初領失業金人數",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-22",
+   "time": "20:00",
+   "title": "寶僑 PG 財報（Q2 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-26",
+   "time": "20:00",
+   "title": "聯合健康 UNH 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-26",
+   "time": "23:00",
+   "title": "消費者信心（1月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-27",
+   "time": "05:30",
+   "title": "Visa V 財報（Q1 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "21:30",
+   "title": "耐久財訂單（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-27",
+   "time": "23:00",
+   "title": "新屋銷售（12月）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "03:00",
+   "title": "FOMC 利率決策",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "05:30",
+   "title": "微軟 MSFT 財報（Q2 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "05:30",
+   "title": "Meta META 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "05:30",
+   "title": "特斯拉 TSLA 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "20:00",
+   "title": "萬事達卡 MA 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "21:30",
+   "title": "初領失業金人數",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "21:30",
+   "title": "國內生產毛額 GDP 初值（Q4）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "21:30",
+   "title": "個人所得與支出 PCE（12月）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-29",
+   "time": "05:30",
+   "title": "蘋果 AAPL 財報（Q1 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:00",
+   "title": "埃克森美孚 XOM 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-29",
+   "time": "21:30",
+   "title": "就業成本指數 ECI（Q4）",
+   "kind": "econ",
+   "star": false,
+   "session": "",
+   "estimated": false
+  }
+ ],
+ "checked_at": "2026-12-11T17:24:00+08:00"
 }
