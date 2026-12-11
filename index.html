@@ -75,15 +75,28 @@ const WD=['日','一','二','三','四','五','六'];
 function fmtDate(k){const d=new Date(k+'T00:00:00');return (d.getMonth()+1)+' 月 '+d.getDate()+' 日（週'+WD[d.getDay()]+'）'}
 function shift(k,days){const d=new Date(k+'T00:00:00');d.setDate(d.getDate()+days);return fmtDate(keyOf(d))}
 function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function renderNext(){
- const now=new Date();
- const up=events.map(e=>({e,at:new Date(e.date+'T'+e.time+':00')})).filter(x=>x.at>now).sort((a,b)=>a.at-b.at)[0];
+// 以台北時區計算「今天」，不受訪客裝置時區影響
+function taipeiToday(){
+ const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+ const g=t=>p.find(x=>x.type===t).value;return g('year')+'-'+g('month')+'-'+g('day');
+}
+let nextAt=null,nextEv=null;
+function pickNext(){
+ const now=Date.now();
+ // 事件時間為台灣時間，明確標 +08:00 再與本機時間比對，任何時區都正確
+ const up=events.map(e=>({e,at:new Date(e.date+'T'+e.time+':00+08:00').getTime()})).filter(x=>x.at>now).sort((a,b)=>a.at-b.at)[0];
+ nextAt=up?up.at:null;nextEv=up?up.e:null;
  if(!up)return;
  document.getElementById('next').style.display='flex';
  document.getElementById('nextWhat').innerHTML=(up.e.star?'<span class="star">★</span> ':'')+esc(up.e.title);
  document.getElementById('nextWhen').textContent=fmtDate(up.e.date)+' '+up.e.time+'（台灣時間）'+(up.e.session?' · '+up.e.session:'')+(up.e.estimated?' · 預估日期':'');
- const ms=up.at-now,d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
- document.getElementById('nextCount').textContent='還有 '+(d>0?d+' 天 ':'')+h+' 小時 '+m+' 分';
+}
+function tick(){
+ if(nextAt===null)return;
+ let ms=nextAt-Date.now();
+ if(ms<=0){pickNext();ms=nextAt===null?0:nextAt-Date.now()}
+ const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
+ document.getElementById('nextCount').textContent='倒數 '+(d>0?d+' 天 ':'')+pad(h)+':'+pad(m)+':'+pad(s);
 }
 function render(){
  const y=cur.getFullYear(),m=cur.getMonth(),key=y+'-'+pad(m+1);
@@ -95,7 +108,7 @@ function render(){
   '<span class="chip"><span class="dot" style="background:#98a2b3"></span>經濟數據 <b>'+list.filter(e=>e.kind==='econ').length+'</b> 項</span>'+
   '<span class="chip"><span class="dot" style="background:var(--blue)"></span>公司財報 <b>'+list.filter(e=>e.kind==='earn').length+'</b> 項</span>'+
   '<span class="chip">點日期看詳情與提醒日</span>';
- const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),tk=keyOf(new Date());
+ const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),tk=taipeiToday();
  let h=WD.map((d,i)=>'<div class="dow'+(i===0||i===6?' we':'')+'">'+d+'</div>').join('');
  for(let i=0;i<first;i++)h+='<div class="cell empty"></div>';
  for(let d=1;d<=days;d++){const dk=key+'-'+pad(d),evs=list.filter(e=>e.date===dk).sort((a,b)=>a.time.localeCompare(b.time));
@@ -132,9 +145,9 @@ fetch('data.json').then(r=>r.json()).then(d=>{events=d.events;
   '<span>🔍 最後檢查日 <b>'+fmtTs(d.checked_at||d.updated_at)+'</b></span>'+
   '<span>📅 下次更新 <b>'+nextUp.getFullYear()+'-'+pad(nextUp.getMonth()+1)+'-01 上午</b></span>';
  document.getElementById('updated').textContent='資料最後更新於 '+fmtTs(d.updated_at)+'，最後檢查於 '+fmtTs(d.checked_at||d.updated_at)+'（台灣時間）；每月 1 日上午檢查並更新新數據。';
- const months=[...new Set(events.map(e=>e.date.slice(0,7)))].sort(),nk=keyOf(new Date()).slice(0,7);
+ const months=[...new Set(events.map(e=>e.date.slice(0,7)))].sort(),nk=taipeiToday().slice(0,7);
  const start=months.includes(nk)?nk:months[0];cur=new Date(+start.slice(0,4),+start.slice(5,7)-1,1);
- sel=keyOf(new Date());renderNext();render();renderDetail();
- setInterval(renderNext,60000);
+ sel=taipeiToday();pickNext();tick();render();renderDetail();
+ setInterval(tick,1000);
 }).catch(()=>{document.getElementById('stats').innerHTML='<span class="chip">資料載入失敗，請稍後重新整理。</span>'});
 </script></body></html>
