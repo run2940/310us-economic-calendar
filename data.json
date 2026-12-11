@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:24:00+08:00",
+ "updated_at": "2026-12-11T17:31:00+08:00",
  "timezone": "Asia/Taipei",
  "events": [
   {
@@ -400,12 +400,30 @@
   },
   {
    "date": "2027-01-20",
+   "time": "05:30",
+   "title": "SpaceX SPCX 財報（Q4/FY2026）",
+   "kind": "earn",
+   "star": true,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-20",
    "time": "21:30",
    "title": "房屋開工與建築許可（12月）",
    "kind": "econ",
    "star": false,
    "session": "",
    "estimated": false
+  },
+  {
+   "date": "2027-01-21",
+   "time": "14:00",
+   "title": "台積電 TSM 財報（Q4 2026）",
+   "kind": "earn",
+   "star": true,
+   "session": "",
+   "estimated": true
   },
   {
    "date": "2027-01-21",
@@ -450,6 +468,24 @@
    "kind": "earn",
    "star": false,
    "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "14:00",
+   "title": "ASML 財報（Q4/全年 2026）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-27",
+   "time": "20:00",
+   "title": "康寧 GLW 財報（Q4 2026）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
    "estimated": true
   },
   {
@@ -508,6 +544,15 @@
   },
   {
    "date": "2027-01-28",
+   "time": "05:30",
+   "title": "ServiceNow NOW 財報（Q4 2026）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-28",
    "time": "20:00",
    "title": "萬事達卡 MA 財報（Q4）",
    "kind": "earn",
@@ -553,6 +598,15 @@
   },
   {
    "date": "2027-01-29",
+   "time": "05:30",
+   "title": "英特爾 INTC 財報（Q4 2026）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-29",
    "time": "20:00",
    "title": "埃克森美孚 XOM 財報（Q4）",
    "kind": "earn",
@@ -570,5 +624,5 @@
    "estimated": false
   }
  ],
- "checked_at": "2026-12-11T17:24:00+08:00"
+ "checked_at": "2026-12-11T17:31:00+08:00"
 }
