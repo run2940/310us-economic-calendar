@@ -2,42 +2,126 @@
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>美國數據公布日曆（台灣時間）</title>
 <style>
-:root{color-scheme:light dark;--bg:#f6f7f9;--card:#fff;--text:#17202a;--muted:#667085;--line:#dfe3e8;--accent:#b42318;--earn:#175cd3;--today:#fff4e5}
-@media(prefers-color-scheme:dark){:root{--bg:#101418;--card:#171d24;--text:#eef2f6;--muted:#9aa7b4;--line:#2a333e;--today:#33270f}}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC",sans-serif;background:var(--bg);color:var(--text)}
-main{max-width:1180px;margin:auto;padding:20px 14px 36px}h1{font-size:26px;margin:4px 0}.sub{color:var(--muted);margin-bottom:16px}
-.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:14px 0}button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 14px;cursor:pointer;font-size:15px}button.on{background:var(--text);color:var(--bg)}
-.month{font-size:21px;font-weight:700}.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.dow{text-align:center;color:var(--muted);font-weight:700;padding:6px}
-.cell{min-height:118px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;overflow:hidden}.cell.empty{opacity:.35}.cell.today{background:var(--today);outline:2px solid #f79009}.num{font-weight:800;margin-bottom:6px}
-.ev{font-size:12.5px;line-height:1.35;margin:5px 0;padding-left:7px;border-left:3px solid #98a2b3}.ev.earn{border-color:var(--earn)}.star{color:var(--accent);font-weight:800}.time{font-weight:700}.tag{color:var(--muted)}
-footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:18px}
-@media(max-width:760px){.cell{min-height:92px;padding:5px;border-radius:8px}.ev{font-size:10.5px}.grid{gap:3px}h1{font-size:22px}}
-</style></head><body><main>
-<h1>美國數據公布日曆</h1><div class="sub">經濟數據與重要公司財報 · 全部為台灣時間 · ★ 為重磅數據</div>
-<div class="bar"><div><button id="prev">‹ 上個月</button> <span class="month" id="month"></span> <button id="next">下個月 ›</button></div>
-<div><button data-f="all" class="on">全部</button> <button data-f="econ">經濟數據</button> <button data-f="earn">公司財報</button></div></div>
-<div id="summary" class="sub"></div><div class="grid" id="grid"></div>
-<footer>時間皆為台灣時間。經濟數據以 BLS、BEA、美國普查局、聯準會、ISM 等官方公告為準。財報涵蓋 24 家公司：AAPL、MSFT、NVDA、AMZN、GOOGL、META、TSLA、AVGO、MU、AMD、ORCL、NFLX、BRK.B、JPM、BAC、WMT、COST、HD、PG、UNH、LLY、XOM、V、MA。盤前以美東 07:00 換算為台灣 20:00，盤後以美東 16:30 換算為台灣隔日 05:30；標「預估」者為公司尚未正式確認。每項提醒為公布前一週與前一晚各一次。<br><span id="updated"></span></footer>
+:root{color-scheme:light dark;--bg:#eef1f6;--card:#fff;--text:#14202e;--muted:#68788c;--line:#e2e8f0;--red:#d92d20;--blue:#175cd3;--amber:#f79009;--today:#fff7e8;--past:.45;--shadow:0 10px 30px rgba(16,42,80,.10)}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1219;--card:#151e29;--text:#edf3f9;--muted:#93a5ba;--line:#263445;--today:#2e2410;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text)}
+.hero{background:linear-gradient(135deg,#0b2a5b 0%,#144a9e 55%,#1b7f8e 100%);color:#fff;padding:34px 16px 64px}
+.hero-in{max-width:1160px;margin:auto}.hero h1{margin:0;font-size:32px;letter-spacing:.5px}.hero p{margin:8px 0 0;color:#cfe2ff;font-size:15px}
+main{max-width:1160px;margin:-44px auto 0;padding:0 14px 40px;position:relative}
+.next{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:18px 20px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+.next .label{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--amber)}.next .what{font-size:20px;font-weight:800;margin-top:3px}
+.next .when{color:var(--muted);font-size:14px;margin-top:2px}.count{font-size:15px;font-weight:800;color:var(--blue);background:rgba(23,92,211,.1);padding:9px 14px;border-radius:999px;white-space:nowrap}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:22px 2px 12px}
+.nav{display:flex;align-items:center;gap:10px}.month{font-size:23px;font-weight:800;min-width:138px;text-align:center}
+button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 15px;cursor:pointer;font-size:14.5px;font-weight:600;transition:.15s}
+button:hover{border-color:var(--blue);color:var(--blue)}button.on{background:#144a9e;border-color:#144a9e;color:#fff}
+.filters{display:flex;gap:7px;flex-wrap:wrap}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin:0 2px 14px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13.5px;color:var(--muted)}
+.chip b{color:var(--text)}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.cal{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:14px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.dow{text-align:center;color:var(--muted);font-weight:800;font-size:13.5px;padding:5px 0 9px}.dow.we{color:var(--red)}
+.cell{min-height:122px;border:1px solid var(--line);border-radius:13px;padding:8px;cursor:pointer;overflow:hidden;background:var(--card);transition:.15s}
+.cell:hover{border-color:var(--blue)}.cell.empty{border:none;background:transparent;cursor:default}.cell.past{opacity:var(--past)}
+.cell.today{background:var(--today);border:2px solid var(--amber)}.cell.sel{outline:2px solid var(--blue);outline-offset:-1px}
+.num{font-weight:800;font-size:15px;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.today-tag{font-size:10.5px;background:var(--amber);color:#fff;border-radius:999px;padding:1px 7px;font-weight:800}
+.ev{font-size:12px;line-height:1.4;margin:4px 0;padding:4px 7px;border-radius:8px;background:rgba(104,120,140,.12);border-left:3px solid #98a2b3}
+.ev.earn{background:rgba(23,92,211,.11);border-left-color:var(--blue)}.ev.big{background:rgba(217,45,32,.10);border-left-color:var(--red)}
+.star{color:var(--red);font-weight:900}.time{font-weight:800;font-variant-numeric:tabular-nums}.tag{color:var(--muted);font-size:11px}
+.more{font-size:11.5px;color:var(--blue);font-weight:700;margin-top:3px}
+.detail{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:18px 20px;margin-top:16px;display:none}
+.detail.show{display:block}.detail h2{margin:0 0 4px;font-size:19px}.detail .hint{color:var(--muted);font-size:13px;margin-bottom:12px}
+.row{display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--line);align-items:flex-start}
+.row .t{font-weight:800;font-variant-numeric:tabular-nums;min-width:52px}.row .b{flex:1}.row .n{font-weight:700}
+.row .m{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.6}
+.badge{font-size:11px;font-weight:800;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.badge.econ{background:rgba(104,120,140,.15);color:var(--muted)}.badge.earn{background:rgba(23,92,211,.13);color:var(--blue)}.badge.big{background:rgba(217,45,32,.12);color:var(--red)}
+footer{color:var(--muted);font-size:13px;line-height:1.8;margin:20px 4px 0}
+@media(max-width:760px){.hero{padding:26px 16px 58px}.hero h1{font-size:25px}.cell{min-height:74px;padding:5px;border-radius:9px}
+.ev{display:none}.cell .dots{display:flex;gap:3px;flex-wrap:wrap}.cell .dots i{width:7px;height:7px;border-radius:50%;background:#98a2b3;display:block}
+.cell .dots i.earn{background:var(--blue)}.cell .dots i.big{background:var(--red)}.num{font-size:13.5px}.cal{padding:8px}.grid{gap:3px}
+.month{font-size:19px;min-width:112px}.next .what{font-size:17px}}
+</style></head><body>
+<header class="hero"><div class="hero-in">
+<h1>🇺🇸 美國數據公布日曆</h1>
+<p>重要經濟數據與公司財報 · 全部換算為台灣時間 · <span style="color:#ffb3ab;font-weight:800">★</span> 為重磅項目</p>
+</div></header>
+<main>
+<section class="next" id="next" style="display:none">
+<div><div class="label">下一個公布</div><div class="what" id="nextWhat"></div><div class="when" id="nextWhen"></div></div>
+<div class="count" id="nextCount"></div>
+</section>
+<div class="bar">
+<div class="nav"><button id="prev">‹ 上個月</button><span class="month" id="month"></span><button id="nextM">下個月 ›</button></div>
+<div class="filters"><button data-f="all" class="on">全部</button><button data-f="econ">經濟數據</button><button data-f="earn">公司財報</button></div>
+</div>
+<div class="stats" id="stats"></div>
+<section class="cal"><div class="grid" id="grid"></div></section>
+<section class="detail" id="detail"></section>
+<footer>時間皆為台灣時間。經濟數據以 BLS、BEA、美國普查局、聯準會、ISM 等官方公告為準。財報涵蓋 24 家公司：AAPL、MSFT、NVDA、AMZN、GOOGL、META、TSLA、AVGO、MU、AMD、ORCL、NFLX、BRK.B、JPM、BAC、WMT、COST、HD、PG、UNH、LLY、XOM、V、MA。盤前以美東 07:00 換算為台灣 20:00，盤後以美東 16:30 換算為台灣隔日 05:30；標「預估」者為公司尚未正式確認，日期可能異動。每項公布會在前一週與前一晚各提醒一次。<br><span id="updated"></span></footer>
 </main><script>
-let events=[],filter='all',cur=new Date();cur.setDate(1);
+let events=[],filter='all',cur=new Date(),sel=null;cur.setDate(1);
 const pad=n=>String(n).padStart(2,'0');
+const keyOf=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const WD=['日','一','二','三','四','五','六'];
+function fmtDate(k){const d=new Date(k+'T00:00:00');return (d.getMonth()+1)+' 月 '+d.getDate()+' 日（週'+WD[d.getDay()]+'）'}
+function shift(k,days){const d=new Date(k+'T00:00:00');d.setDate(d.getDate()+days);return fmtDate(keyOf(d))}
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function renderNext(){
+ const now=new Date();
+ const up=events.map(e=>({e,at:new Date(e.date+'T'+e.time+':00')})).filter(x=>x.at>now).sort((a,b)=>a.at-b.at)[0];
+ if(!up)return;
+ document.getElementById('next').style.display='flex';
+ document.getElementById('nextWhat').innerHTML=(up.e.star?'<span class="star">★</span> ':'')+esc(up.e.title);
+ document.getElementById('nextWhen').textContent=fmtDate(up.e.date)+' '+up.e.time+'（台灣時間）'+(up.e.session?' · '+up.e.session:'')+(up.e.estimated?' · 預估日期':'');
+ const ms=up.at-now,d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+ document.getElementById('nextCount').textContent='還有 '+(d>0?d+' 天 ':'')+h+' 小時 '+m+' 分';
+}
 function render(){
  const y=cur.getFullYear(),m=cur.getMonth(),key=y+'-'+pad(m+1);
  document.getElementById('month').textContent=y+' 年 '+(m+1)+' 月';
  const list=events.filter(e=>e.date.startsWith(key)&&(filter==='all'||e.kind===filter));
- document.getElementById('summary').textContent='共 '+list.length+' 項 · 重磅 '+list.filter(e=>e.star).length+' 項 · 財報 '+list.filter(e=>e.kind==='earn').length+' 項';
- const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),today=new Date(),tk=today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
- let h=['日','一','二','三','四','五','六'].map(d=>'<div class="dow">'+d+'</div>').join('');
+ document.getElementById('stats').innerHTML=
+  '<span class="chip">本月共 <b>'+list.length+'</b> 項</span>'+
+  '<span class="chip"><span class="dot" style="background:var(--red)"></span>重磅 <b>'+list.filter(e=>e.star).length+'</b> 項</span>'+
+  '<span class="chip"><span class="dot" style="background:#98a2b3"></span>經濟數據 <b>'+list.filter(e=>e.kind==='econ').length+'</b> 項</span>'+
+  '<span class="chip"><span class="dot" style="background:var(--blue)"></span>公司財報 <b>'+list.filter(e=>e.kind==='earn').length+'</b> 項</span>'+
+  '<span class="chip">點日期看詳情與提醒日</span>';
+ const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),tk=keyOf(new Date());
+ let h=WD.map((d,i)=>'<div class="dow'+(i===0||i===6?' we':'')+'">'+d+'</div>').join('');
  for(let i=0;i<first;i++)h+='<div class="cell empty"></div>';
- for(let d=1;d<=days;d++){const dk=key+'-'+pad(d),evs=list.filter(e=>e.date===dk);
-  h+='<div class="cell'+(dk===tk?' today':'')+'"><div class="num">'+d+'</div>'+evs.map(e=>'<div class="ev '+e.kind+'"><span class="time">'+e.time+'</span> '+(e.star?'<span class="star">★</span> ':'')+e.title+(e.session?' <span class="tag">'+e.session+'</span>':'')+(e.estimated?' <span class="tag">預估</span>':'')+'</div>').join('')+'</div>';}
+ for(let d=1;d<=days;d++){const dk=key+'-'+pad(d),evs=list.filter(e=>e.date===dk).sort((a,b)=>a.time.localeCompare(b.time));
+  const shown=evs.slice(0,3);
+  h+='<div class="cell'+(dk===tk?' today':'')+(dk<tk?' past':'')+(dk===sel?' sel':'')+'" data-d="'+dk+'">'
+   +'<div class="num">'+d+(dk===tk?'<span class="today-tag">今天</span>':'')+'</div>'
+   +shown.map(e=>'<div class="ev '+e.kind+(e.star?' big':'')+'"><span class="time">'+e.time+'</span> '+(e.star?'<span class="star">★</span> ':'')+esc(e.title)+(e.session?' <span class="tag">'+e.session+'</span>':'')+(e.estimated?' <span class="tag">預估</span>':'')+'</div>').join('')
+   +(evs.length>3?'<div class="more">+'+(evs.length-3)+' 項</div>':'')
+   +(evs.length?'<div class="dots">'+evs.slice(0,8).map(e=>'<i class="'+e.kind+(e.star?' big':'')+'"></i>').join('')+'</div>':'')
+   +'</div>';}
  document.getElementById('grid').innerHTML=h;
+ document.querySelectorAll('.cell[data-d]').forEach(c=>c.onclick=()=>{sel=c.dataset.d;render();renderDetail()});
+}
+function renderDetail(){
+ const box=document.getElementById('detail');
+ if(!sel){box.className='detail';return}
+ const evs=events.filter(e=>e.date===sel&&(filter==='all'||e.kind===filter)).sort((a,b)=>a.time.localeCompare(b.time));
+ box.className='detail show';
+ box.innerHTML='<h2>'+fmtDate(sel)+'</h2><div class="hint">'+(evs.length?'共 '+evs.length+' 項公布（台灣時間）':'這天沒有符合篩選的公布項目')+'</div>'
+  +evs.map(e=>'<div class="row"><div class="t">'+e.time+'</div><div class="b"><div class="n">'+(e.star?'<span class="star">★</span> ':'')+esc(e.title)+'</div>'
+   +'<div class="m">'+(e.session?'美股'+e.session+'公布 · ':'')+(e.estimated?'預估日期，尚未經公司確認 · ':'')
+   +'提醒：'+shift(e.date,-7)+' 晚上約 8 點、'+shift(e.date,-1)+' 晚上約 8 點</div></div>'
+   +'<span class="badge '+(e.star?'big':e.kind)+'">'+(e.kind==='earn'?'公司財報':'經濟數據')+'</span></div>').join('');
+ box.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 document.getElementById('prev').onclick=()=>{cur.setMonth(cur.getMonth()-1);render()};
-document.getElementById('next').onclick=()=>{cur.setMonth(cur.getMonth()+1);render()};
-document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));render()});
-fetch('data.json').then(r=>r.json()).then(d=>{events=d.events;document.getElementById('updated').textContent='資料更新於 '+d.updated_at.replace('T',' ').slice(0,16)+'（台灣時間）';
- const months=[...new Set(events.map(e=>e.date.slice(0,7)))].sort(),now=new Date(),nk=now.getFullYear()+'-'+pad(now.getMonth()+1);
- const start=months.includes(nk)?nk:months[0];cur=new Date(+start.slice(0,4),+start.slice(5,7)-1,1);render();
-}).catch(()=>{document.getElementById('summary').textContent='資料載入失敗，請稍後重新整理。'});
+document.getElementById('nextM').onclick=()=>{cur.setMonth(cur.getMonth()+1);render()};
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));render();renderDetail()});
+fetch('data.json').then(r=>r.json()).then(d=>{events=d.events;
+ document.getElementById('updated').textContent='資料更新於 '+d.updated_at.replace('T',' ').slice(0,16)+'（台灣時間），每月 1 日更新。';
+ const months=[...new Set(events.map(e=>e.date.slice(0,7)))].sort(),nk=keyOf(new Date()).slice(0,7);
+ const start=months.includes(nk)?nk:months[0];cur=new Date(+start.slice(0,4),+start.slice(5,7)-1,1);
+ sel=keyOf(new Date());renderNext();render();renderDetail();
+ setInterval(renderNext,60000);
+}).catch(()=>{document.getElementById('stats').innerHTML='<span class="chip">資料載入失敗，請稍後重新整理。</span>'});
 </script></body></html>
