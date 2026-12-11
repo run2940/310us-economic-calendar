@@ -137,7 +137,7 @@ function renderDetail(){
 document.getElementById('prev').onclick=()=>{cur.setMonth(cur.getMonth()-1);render()};
 document.getElementById('nextM').onclick=()=>{cur.setMonth(cur.getMonth()+1);render()};
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));render();renderDetail()});
-fetch('data.json').then(r=>r.json()).then(d=>{events=d.events;
+fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{events=d.events;
  const fmtTs=s=>s?s.replace('T',' ').slice(0,16):'—';
  const nowD=new Date(),nextUp=new Date(nowD.getFullYear(),nowD.getMonth()+1,1);
  document.getElementById('status').innerHTML=
