@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T10:48:00+08:00",
+ "updated_at": "2026-12-12T10:55:00+08:00",
  "timezone": "Asia/Taipei",
  "events": [
   {
@@ -454,6 +454,15 @@
   },
   {
    "date": "2027-01-26",
+   "time": "20:00",
+   "title": "Kimberly-Clark（KMB）財報",
+   "kind": "earn",
+   "star": false,
+   "session": "盤前",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-26",
    "time": "23:00",
    "title": "消費者信心（1月）",
    "kind": "econ",
@@ -633,5 +642,5 @@
    "estimated": false
   }
  ],
- "checked_at": "2026-12-12T10:48:00+08:00"
+ "checked_at": "2026-12-12T10:55:00+08:00"
 }
