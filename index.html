@@ -56,9 +56,8 @@ button:hover{border-color:var(--blue);color:var(--blue)}button.on{background:#14
 .badge{font-size:11px;font-weight:800;border-radius:999px;padding:2px 9px;white-space:nowrap}
 .badge.econ{background:rgba(104,120,140,.15);color:var(--muted)}.badge.earn{background:rgba(23,92,211,.13);color:var(--blue)}.badge.big{background:rgba(217,45,32,.12);color:var(--red)}
 footer{color:var(--muted);font-size:13px;line-height:1.8;margin:20px 4px 0}
-@media(max-width:760px){.hero{padding:26px 16px 58px}.hero h1{font-size:25px}.hero-status{align-items:flex-start;text-align:left}.cell{min-height:74px;padding:5px;border-radius:9px}
-.ev{display:none}.cell .dots{display:flex;gap:3px;flex-wrap:wrap}.cell .dots i{width:7px;height:7px;border-radius:50%;background:#98a2b3;display:block}
-.cell .dots i.earn{background:var(--blue)}.cell .dots i.big{background:var(--red)}.num{font-size:13.5px}.cal{padding:8px}.grid{gap:3px}
+@media(max-width:760px){.hero{padding:26px 16px 58px}.hero h1{font-size:25px}.hero-status{align-items:flex-start;text-align:left}.cell{min-height:104px;padding:4px 3px;border-radius:9px}
+.ev{display:block;font-size:9.5px;line-height:1.35;margin:2px 0;padding:2px 3px;border-radius:5px;border-left-width:2px;word-break:break-all}.ev .tag{display:none}.cell .dots{display:none}.more{font-size:9.5px}.num{font-size:13.5px}.cal{padding:8px}.grid{gap:3px}
 .month{font-size:19px;min-width:112px}.next .what{font-size:17px}}
 </style></head><body>
 <header class="hero"><div class="hero-in">
@@ -127,10 +126,10 @@ function render(){
  let h=WD.map((d,i)=>'<div class="dow'+(i===0||i===6?' we':'')+'">'+d+'</div>').join('');
  for(let i=0;i<first;i++)h+='<div class="cell empty"></div>';
  for(let d=1;d<=days;d++){const dk=key+'-'+pad(d),evs=list.filter(e=>e.date===dk).sort((a,b)=>a.time.localeCompare(b.time));
-  const shown=evs.slice(0,3);
+  const shown=evs.slice(0,3);const short=t=>{const m=t.match(/（([A-Z.]{1,6})）/);if(m)return m[1];return t.replace(/（.*?）/g,'').slice(0,7)};
   h+='<div class="cell'+(dk===tk?' today':'')+(dk<tk?' past':'')+(dk===sel?' sel':'')+'" data-d="'+dk+'">'
    +'<div class="num">'+d+(dk===tk?'<span class="today-tag">今天</span>':'')+'</div>'
-   +shown.map(e=>'<div class="ev '+e.kind+(e.star?' big':'')+'"><span class="time">'+e.time+'</span> '+(e.star?'<span class="star">★</span> ':'')+esc(e.title)+(e.session?' <span class="tag">'+e.session+'</span>':'')+(e.estimated?' <span class="tag">預估</span>':'')+'</div>').join('')
+   +shown.map(e=>'<div class="ev '+e.kind+(e.star?' big':'')+'"><span class="time">'+e.time+'</span> '+(e.star?'<span class="star">★</span> ':'') +esc(short(e.title))+(e.session?' <span class="tag">'+e.session+'</span>':'')+(e.estimated?' <span class="tag">預估</span>':'')+'</div>').join('')
    +(evs.length>3?'<div class="more">+'+(evs.length-3)+' 項</div>':'')
    +(evs.length?'<div class="dots">'+evs.slice(0,8).map(e=>'<i class="'+e.kind+(e.star?' big':'')+'"></i>').join('')+'</div>':'')
    +'</div>';}
@@ -143,7 +142,7 @@ function renderDetail(){
  const evs=events.filter(e=>e.date===sel&&(filter==='all'||e.kind===filter)).sort((a,b)=>a.time.localeCompare(b.time));
  box.className='detail show';
  box.innerHTML='<h2>'+fmtDate(sel)+'</h2><div class="hint">'+(evs.length?'共 '+evs.length+' 項公布（台灣時間）':'這天沒有符合篩選的公布項目')+'</div>'
-  +evs.map(e=>'<div class="row"><div class="t">'+e.time+'</div><div class="b"><div class="n">'+(e.star?'<span class="star">★</span> ':'')+esc(e.title)+'</div>'
+  +evs.map(e=>'<div class="row"><div class="t">'+e.time+'</div><div class="b"><div class="n">'+(e.star?'<span class="star">★</span> ':'') +esc(short(e.title))+'</div>'
    +'<div class="m">'+(e.session?'美股'+e.session+'公布 · ':'')+(e.estimated?'預估日期，尚未經公司確認 · ':'')
    +'提醒：'+shift(e.date,-7)+' 晚上約 8 點、'+shift(e.date,-1)+' 晚上約 8 點</div></div>'
    +'<span class="badge '+(e.star?'big':e.kind)+'">'+(e.kind==='earn'?'公司財報':'經濟數據')+'</span></div>').join('');
