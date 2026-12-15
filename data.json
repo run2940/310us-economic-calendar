@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T10:55:00+08:00",
+ "updated_at": "2026-12-15T12:55:00+08:00",
  "timezone": "Asia/Taipei",
  "events": [
   {
@@ -154,6 +154,24 @@
    "star": false,
    "session": "",
    "estimated": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:00",
+   "title": "台灣國安基金修法公聽會（立法院財政委員會）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "16:00",
+   "title": "台灣央行理監事會利率決議（升降息討論）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": true
   },
   {
    "date": "2026-12-17",
@@ -642,5 +660,5 @@
    "estimated": false
   }
  ],
- "checked_at": "2026-12-12T10:55:00+08:00"
+ "checked_at": "2026-12-15T12:55:00+08:00"
 }
