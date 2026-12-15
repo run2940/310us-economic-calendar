@@ -95,18 +95,18 @@
   {
    "date": "2026-12-10",
    "time": "21:30",
-   "title": "消費者物價指數 CPI（11月）",
+   "title": "初領失業金人數（截至12月5日當週）",
    "kind": "econ",
-   "star": true,
+   "star": false,
    "session": "",
    "estimated": false
   },
   {
    "date": "2026-12-10",
    "time": "21:30",
-   "title": "初領失業金人數（截至12月5日當週）",
+   "title": "消費者物價指數 CPI（11月）",
    "kind": "econ",
-   "star": false,
+   "star": true,
    "session": "",
    "estimated": false
   },
@@ -141,7 +141,7 @@
    "date": "2026-12-16",
    "time": "13:30",
    "title": "台指期結算日（12月契約最後結算）",
-   "kind": "econ",
+   "kind": "taiwan",
    "star": true,
    "session": "",
    "estimated": false
@@ -168,7 +168,7 @@
    "date": "2026-12-17",
    "time": "09:00",
    "title": "台灣國安基金修法公聽會（立法院財政委員會）",
-   "kind": "econ",
+   "kind": "taiwan",
    "star": true,
    "session": "",
    "estimated": false
@@ -177,7 +177,7 @@
    "date": "2026-12-17",
    "time": "16:00",
    "title": "台灣央行理監事會利率決議（升降息討論）",
-   "kind": "econ",
+   "kind": "taiwan",
    "star": true,
    "session": "",
    "estimated": true
@@ -185,7 +185,7 @@
   {
    "date": "2026-12-17",
    "time": "21:30",
-   "title": "進出口物價指數（11月）",
+   "title": "初領失業金人數（截至12月12日當週）",
    "kind": "econ",
    "star": false,
    "session": "",
@@ -203,7 +203,7 @@
   {
    "date": "2026-12-17",
    "time": "21:30",
-   "title": "初領失業金人數（截至12月12日當週）",
+   "title": "進出口物價指數（11月）",
    "kind": "econ",
    "star": false,
    "session": "",
@@ -222,7 +222,7 @@
    "date": "2026-12-18",
    "time": "22:30",
    "title": "美股四巫日（股指期貨/選擇權到期結算）",
-   "kind": "econ",
+   "kind": "market",
    "star": true,
    "session": "",
    "estimated": false
@@ -311,7 +311,7 @@
   {
    "date": "2027-01-05",
    "time": "23:00",
-   "title": "JOLTS 職缺（11月）",
+   "title": "ISM 製造業 PMI（12月）",
    "kind": "econ",
    "star": false,
    "session": "",
@@ -320,7 +320,7 @@
   {
    "date": "2027-01-05",
    "time": "23:00",
-   "title": "ISM 製造業 PMI（12月）",
+   "title": "JOLTS 職缺（11月）",
    "kind": "econ",
    "star": false,
    "session": "",
@@ -410,7 +410,7 @@
   {
    "date": "2027-01-15",
    "time": "21:30",
-   "title": "零售銷售（12月）",
+   "title": "進出口物價（12月）",
    "kind": "econ",
    "star": false,
    "session": "",
@@ -419,7 +419,7 @@
   {
    "date": "2027-01-15",
    "time": "21:30",
-   "title": "進出口物價（12月）",
+   "title": "零售銷售（12月）",
    "kind": "econ",
    "star": false,
    "session": "",
@@ -442,6 +442,15 @@
    "star": true,
    "session": "盤後",
    "estimated": true
+  },
+  {
+   "date": "2027-01-20",
+   "time": "13:30",
+   "title": "台指期結算日（1月契約最後結算）",
+   "kind": "taiwan",
+   "star": true,
+   "session": "",
+   "estimated": false
   },
   {
    "date": "2027-01-20",
@@ -482,7 +491,7 @@
   {
    "date": "2027-01-26",
    "time": "20:00",
-   "title": "聯合健康 UNH 財報（Q4）",
+   "title": "Kimberly-Clark（KMB）財報",
    "kind": "earn",
    "star": false,
    "session": "盤前",
@@ -491,7 +500,7 @@
   {
    "date": "2027-01-26",
    "time": "20:00",
-   "title": "Kimberly-Clark（KMB）財報",
+   "title": "聯合健康 UNH 財報（Q4）",
    "kind": "earn",
    "star": false,
    "session": "盤前",
@@ -572,25 +581,7 @@
   {
    "date": "2027-01-28",
    "time": "05:30",
-   "title": "微軟 MSFT 財報（Q2 FY2027）",
-   "kind": "earn",
-   "star": false,
-   "session": "盤後",
-   "estimated": true
-  },
-  {
-   "date": "2027-01-28",
-   "time": "05:30",
    "title": "Meta META 財報（Q4）",
-   "kind": "earn",
-   "star": false,
-   "session": "盤後",
-   "estimated": true
-  },
-  {
-   "date": "2027-01-28",
-   "time": "05:30",
-   "title": "特斯拉 TSLA 財報（Q4）",
    "kind": "earn",
    "star": false,
    "session": "盤後",
@@ -607,12 +598,39 @@
   },
   {
    "date": "2027-01-28",
+   "time": "05:30",
+   "title": "微軟 MSFT 財報（Q2 FY2027）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "05:30",
+   "title": "特斯拉 TSLA 財報（Q4）",
+   "kind": "earn",
+   "star": false,
+   "session": "盤後",
+   "estimated": true
+  },
+  {
+   "date": "2027-01-28",
    "time": "20:00",
    "title": "萬事達卡 MA 財報（Q4）",
    "kind": "earn",
    "star": false,
    "session": "盤前",
    "estimated": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "21:30",
+   "title": "個人所得與支出 PCE（12月）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
+   "estimated": false
   },
   {
    "date": "2027-01-28",
@@ -633,18 +651,9 @@
    "estimated": false
   },
   {
-   "date": "2027-01-28",
-   "time": "21:30",
-   "title": "個人所得與支出 PCE（12月）",
-   "kind": "econ",
-   "star": true,
-   "session": "",
-   "estimated": false
-  },
-  {
    "date": "2027-01-29",
    "time": "05:30",
-   "title": "蘋果 AAPL 財報（Q1 FY2027）",
+   "title": "英特爾 INTC 財報（Q4 2026）",
    "kind": "earn",
    "star": false,
    "session": "盤後",
@@ -653,7 +662,7 @@
   {
    "date": "2027-01-29",
    "time": "05:30",
-   "title": "英特爾 INTC 財報（Q4 2026）",
+   "title": "蘋果 AAPL 財報（Q1 FY2027）",
    "kind": "earn",
    "star": false,
    "session": "盤後",

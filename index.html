@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>310_台美重大事件公佈日曆</title>
-<meta name="description" content="美國重要經濟數據與 57 家重要公司財報公布日曆，全部換算為台灣時間，每月 1 日更新。請以各發布機構與公司官網公告為準。">
+<meta name="description" content="台美重大事件公佈日曆：美國經濟數據、57 家重要公司財報、台灣央行與國安基金、台指期結算、美股四巫日，全部以台灣時間顯示，每月 1 日更新。請以各發布機構與公司官網公告為準。">
 <link rel="canonical" href="https://run2940.github.io/310us-economic-calendar/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="310_台美重大事件公佈日曆">
 <meta property="og:title" content="310_台美重大事件公佈日曆">
-<meta property="og:description" content="美國重要經濟數據與 57 家重要公司財報公布日曆，全部換算為台灣時間，每月 1 日更新。請以官網公告為準。">
+<meta property="og:description" content="美國經濟數據、57 家公司財報、台灣事件、台指期結算與美股四巫日，全部以台灣時間顯示，每月 1 日更新。請以官網公告為準。">
 <meta property="og:url" content="https://run2940.github.io/310us-economic-calendar/">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="310_台美重大事件公佈日曆">
-<meta name="twitter:description" content="美國重要經濟數據與 57 家重要公司財報公布日曆，全部換算為台灣時間，每月 1 日更新。">
+<meta name="twitter:description" content="美國經濟數據、57 家公司財報、台灣事件、台指期結算與美股四巫日，全部以台灣時間顯示，每月 1 日更新。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2a5b'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='white' text-anchor='middle'%3E310%3C/text%3E%3C/svg%3E">
 <style>
 :root{color-scheme:light dark;--bg:#eef1f6;--card:#fff;--text:#14202e;--muted:#68788c;--line:#e2e8f0;--red:#d92d20;--blue:#175cd3;--amber:#f79009;--today:#fff7e8;--past:.45;--shadow:0 10px 30px rgba(16,42,80,.10)}
@@ -45,7 +45,7 @@ button:hover{border-color:var(--blue);color:var(--blue)}button.on{background:#14
 .num{font-weight:800;font-size:15px;margin-bottom:6px;display:flex;align-items:center;gap:6px}
 .today-tag{font-size:10.5px;background:var(--amber);color:#fff;border-radius:999px;padding:1px 7px;font-weight:800}
 .ev{font-size:12px;line-height:1.4;margin:4px 0;padding:4px 7px;border-radius:8px;background:rgba(104,120,140,.12);border-left:3px solid #98a2b3}
-.ev.earn{background:rgba(23,92,211,.11);border-left-color:var(--blue)}.ev.big{background:rgba(217,45,32,.10);border-left-color:var(--red)}
+.ev.earn{background:rgba(23,92,211,.11);border-left-color:var(--blue)}.ev.taiwan{background:rgba(181,71,8,.12);border-left-color:#b54708}.ev.market{background:rgba(105,65,198,.12);border-left-color:#6941c6}.ev.big{background:rgba(217,45,32,.10);border-left-color:var(--red)}
 .star{color:var(--red);font-weight:900}.time{font-weight:800;font-variant-numeric:tabular-nums}.tag{color:var(--muted);font-size:11px}
 .more{font-size:11.5px;color:var(--blue);font-weight:700;margin-top:3px}
 .detail{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:18px 20px;margin-top:16px;display:none}
@@ -54,7 +54,7 @@ button:hover{border-color:var(--blue);color:var(--blue)}button.on{background:#14
 .row .t{font-weight:800;font-variant-numeric:tabular-nums;min-width:52px}.row .b{flex:1}.row .n{font-weight:700}
 .row .m{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.6}
 .badge{font-size:11px;font-weight:800;border-radius:999px;padding:2px 9px;white-space:nowrap}
-.badge.econ{background:rgba(104,120,140,.15);color:var(--muted)}.badge.earn{background:rgba(23,92,211,.13);color:var(--blue)}.badge.big{background:rgba(217,45,32,.12);color:var(--red)}
+.badge.econ{background:rgba(104,120,140,.15);color:var(--muted)}.badge.earn{background:rgba(23,92,211,.13);color:var(--blue)}.badge.taiwan{background:rgba(181,71,8,.14);color:#b54708}.badge.market{background:rgba(105,65,198,.14);color:#6941c6}.badge.big{background:rgba(217,45,32,.12);color:var(--red)}
 footer{color:var(--muted);font-size:13px;line-height:1.8;margin:20px 4px 0}
 @media(max-width:760px){.hero{padding:26px 16px 58px}.hero h1{font-size:25px}.hero-status{align-items:flex-start;text-align:left}.cell{min-height:104px;padding:4px 3px;border-radius:9px}
 .ev{display:block;font-size:9.5px;line-height:1.35;margin:2px 0;padding:2px 3px;border-radius:5px;border-left-width:2px;word-break:break-all}.ev .tag{display:none}.cell .dots{display:none}.more{font-size:9.5px}.num{font-size:13.5px}.cal{padding:8px}.grid{gap:3px}
@@ -62,7 +62,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.8;margin:20px 4px 0}
 </style></head><body>
 <header class="hero"><div class="hero-in">
 <div><h1>310_台美重大事件公佈日曆</h1>
-<p>重要經濟數據與公司財報 · 全部換算為台灣時間 · <span style="color:#ffb3ab;font-weight:800">★</span> 為重磅項目</p></div>
+<p>美國數據 · 公司財報 · 台灣事件 · 四巫日 — 全部以台灣時間顯示 · <span style="color:#ffb3ab;font-weight:800">★</span> 為重磅項目</p></div>
 <div class="hero-status" id="status"></div>
 </div></header>
 <main>
@@ -72,14 +72,14 @@ footer{color:var(--muted);font-size:13px;line-height:1.8;margin:20px 4px 0}
 </section>
 <div class="bar">
 <div class="nav"><button id="prev">‹ 上個月</button><span class="month" id="month"></span><button id="nextM">下個月 ›</button></div>
-<div class="filters"><button data-f="all" class="on">全部</button><button data-f="econ">經濟數據</button><button data-f="earn">公司財報</button></div>
+<div class="filters"><button data-f="all" class="on">全部</button><button data-f="econ">經濟數據</button><button data-f="earn">公司財報</button><button data-f="taiwan">台灣事件</button><button data-f="market">美股事件</button></div>
 </div>
 <div class="stats" id="stats"></div>
 <section class="cal"><div class="grid" id="grid"></div></section>
 <section class="detail" id="detail"></section>
-<footer>時間皆為台灣時間。經濟數據以 BLS、BEA、美國普查局、聯準會、ISM 等官方公告為準。財報涵蓋 57 家公司：七巨頭 AAPL、MSFT、NVDA、AMZN、GOOGL、META、TSLA，加上 ANT（Anthropic）、SPCX（SpaceX）、AVGO、MU、AMD、ORCL、NFLX、BRK.B、JPM、BAC、WMT、COST、HD、PG、UNH、LLY、XOM、V、MA，矽光子 COHR、LITE、MRVL、ANET、AAOI、GLW，軟體 CRM、NOW、PLTR、CRWD、PANW、SNOW、ADBE、INTU、WDAY、DDOG，半導體 TSM、ASML、INTC、QCOM、ARM、SMCI，納斯達克100新納入 GM（通用汽車）、HLT（希爾頓）、KMB（金佰利）、MDLN（Medline），納斯達克100剔除 ALNY（阿里拉姆製藥）、CRWV（CoreWeave）、DXCM（德康醫療）、MCHP（微芯科技）、ODFL（Old Dominion）。盤前以美東 07:00 換算為台灣 20:00，盤後以美東 16:30 換算為台灣隔日 05:30；標「預估」者為公司尚未正式確認，日期可能異動。每項公布會在前一週與前一晚各提醒一次。<br><span id="updated"></span><div style="margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)">
+<footer>時間皆為台灣時間。美國經濟數據以 BLS、BEA、美國普查局、聯準會、ISM 等官方公告為準；台灣事件（央行理監事會利率決議、國安基金公聽會／管理委員會、台指期每月第三個週三結算）以中央銀行、立法院、臺灣期貨交易所公告為準；美股四巫日為每年 3、6、9、12 月第三個週五（遇美股休市提前至週四）。財報涵蓋 57 家公司：七巨頭 AAPL、MSFT、NVDA、AMZN、GOOGL、META、TSLA，加上 ANT（Anthropic）、SPCX（SpaceX）、AVGO、MU、AMD、ORCL、NFLX、BRK.B、JPM、BAC、WMT、COST、HD、PG、UNH、LLY、XOM、V、MA，矽光子 COHR、LITE、MRVL、ANET、AAOI、GLW，軟體 CRM、NOW、PLTR、CRWD、PANW、SNOW、ADBE、INTU、WDAY、DDOG，半導體 TSM、ASML、INTC、QCOM、ARM、SMCI，納斯達克100新納入 GM（通用汽車）、HLT（希爾頓）、KMB（金佰利）、MDLN（Medline），納斯達克100剔除 ALNY（阿里拉姆製藥）、CRWV（CoreWeave）、DXCM（德康醫療）、MCHP（微芯科技）、ODFL（Old Dominion）。盤前以美東 07:00 換算為台灣 20:00，盤後以美東 16:30 換算為台灣隔日 05:30；標「預估」者為公司尚未正式確認，日期可能異動。每項公布會在前一週與前一晚各提醒一次。<br><span id="updated"></span><div style="margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)">
 <b>免責聲明</b><br>
-本網站僅供資訊參考，不構成投資建議、要約或招攬，投資決策請自行判斷並自負風險。所有公布日期與時間請以各發布機構（BLS、BEA、美國普查局、聯準會、ISM、Conference Board、美國勞工部等）及各公司投資人關係（IR）官網公告為準；本網站資料整理自公開來源，不保證正確性、完整性與即時性，可能有誤植、延遲或未及更新之情形。標示「預估」之財報日期為財報日曆推估，公司尚未正式確認，可能提前、延後或取消；官方日程亦可能因政府停擺、假期或突發事件臨時異動。時間由美東時間換算為台灣時間，美國日光節約時間切換期間請特別留意，實際公布時間以官方公告為準。盤前／盤後為概略分類，個別公司實際發布時刻可能不同。使用者應於重要決策前自行至官網查證最新資訊；因使用本網站資料所生之任何損失，本網站不負賠償責任。頁面所列公司名稱與股票代號僅供識別，商標權歸各公司所有。
+本網站僅供資訊參考，不構成投資建議、要約或招攬，投資決策請自行判斷並自負風險。所有公布日期與時間請以各發布機構（BLS、BEA、美國普查局、聯準會、ISM、Conference Board、美國勞工部、台灣中央銀行、立法院、臺灣期貨交易所等）及各公司投資人關係（IR）官網公告為準；本網站資料整理自公開來源，不保證正確性、完整性與即時性，可能有誤植、延遲或未及更新之情形。標示「預估」之財報日期為財報日曆推估，公司尚未正式確認，可能提前、延後或取消；官方日程亦可能因政府停擺、假期或突發事件臨時異動。時間由美東時間換算為台灣時間，美國日光節約時間切換期間請特別留意，實際公布時間以官方公告為準。盤前／盤後為概略分類，個別公司實際發布時刻可能不同。使用者應於重要決策前自行至官網查證最新資訊；因使用本網站資料所生之任何損失，本網站不負賠償責任。頁面所列公司名稱與股票代號僅供識別，商標權歸各公司所有。
 </div></footer>
 </main><script>
 let events=[],filter='all',cur=new Date(),sel=null;cur.setDate(1);
@@ -121,6 +121,8 @@ function render(){
   '<span class="chip"><span class="dot" style="background:var(--red)"></span>重磅 <b>'+list.filter(e=>e.star).length+'</b> 項</span>'+
   '<span class="chip"><span class="dot" style="background:#98a2b3"></span>經濟數據 <b>'+list.filter(e=>e.kind==='econ').length+'</b> 項</span>'+
   '<span class="chip"><span class="dot" style="background:var(--blue)"></span>公司財報 <b>'+list.filter(e=>e.kind==='earn').length+'</b> 項</span>'+
+  '<span class="chip"><span class="dot" style="background:#b54708"></span>台灣事件 <b>'+list.filter(e=>e.kind==='taiwan').length+'</b> 項</span>'+
+  '<span class="chip"><span class="dot" style="background:#6941c6"></span>美股事件 <b>'+list.filter(e=>e.kind==='market').length+'</b> 項</span>'+
   '<span class="chip">點日期看詳情與提醒日</span>';
  const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),tk=taipeiToday();
  let h=WD.map((d,i)=>'<div class="dow'+(i===0||i===6?' we':'')+'">'+d+'</div>').join('');
@@ -145,7 +147,7 @@ function renderDetail(){
   +evs.map(e=>'<div class="row"><div class="t">'+e.time+'</div><div class="b"><div class="n">'+(e.star?'<span class="star">★</span> ':'') +esc(e.title)+'</div>'
    +'<div class="m">'+(e.session?'美股'+e.session+'公布 · ':'')+(e.estimated?'預估日期，尚未經公司確認 · ':'')
    +'提醒：'+shift(e.date,-7)+' 晚上約 8 點、'+shift(e.date,-1)+' 晚上約 8 點</div></div>'
-   +'<span class="badge '+(e.star?'big':e.kind)+'">'+(e.kind==='earn'?'公司財報':'經濟數據')+'</span></div>').join('');
+   +'<span class="badge '+e.kind+'">'+({earn:'公司財報',taiwan:'台灣事件',market:'美股事件'}[e.kind]||'經濟數據')+'</span></div>').join('');
  box.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 document.getElementById('prev').onclick=()=>{cur.setMonth(cur.getMonth()-1);render()};
