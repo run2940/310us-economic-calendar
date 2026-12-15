@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T12:55:00+08:00",
+ "updated_at": "2026-12-15T13:40:00+08:00",
  "timezone": "Asia/Taipei",
  "events": [
   {
@@ -207,6 +207,15 @@
    "kind": "earn",
    "star": false,
    "session": "盤後",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "22:30",
+   "title": "美股四巫日（股指期貨/選擇權到期結算）",
+   "kind": "econ",
+   "star": true,
+   "session": "",
    "estimated": false
   },
   {
@@ -660,5 +669,5 @@
    "estimated": false
   }
  ],
- "checked_at": "2026-12-15T12:55:00+08:00"
+ "checked_at": "2026-12-15T13:40:00+08:00"
 }
