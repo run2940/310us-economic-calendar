@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:40:00+08:00",
+ "updated_at": "2026-12-15T14:02:00+08:00",
  "timezone": "Asia/Taipei",
  "events": [
   {
@@ -134,6 +134,15 @@
    "title": "生產者物價指數 PPI（11月）",
    "kind": "econ",
    "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:30",
+   "title": "台指期結算日（12月契約最後結算）",
+   "kind": "econ",
+   "star": true,
    "session": "",
    "estimated": false
   },
@@ -669,5 +678,5 @@
    "estimated": false
   }
  ],
- "checked_at": "2026-12-15T13:40:00+08:00"
+ "checked_at": "2026-12-15T14:02:00+08:00"
 }
