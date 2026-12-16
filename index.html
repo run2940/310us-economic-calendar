@@ -67,7 +67,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.8;margin:20px 4px 0}
 </div></header>
 <main>
 <section class="next" id="next" style="display:none">
-<div><div class="label">下一個公布</div><div class="what" id="nextWhat"></div><div class="when" id="nextWhen"></div></div>
+<div><div class="label">下一個公布日 · 當日全部事件</div><div class="what" id="nextWhat"></div><div class="when" id="nextWhen"></div></div>
 <div class="count" id="nextCount"></div>
 </section>
 <div class="bar">
@@ -97,13 +97,14 @@ function taipeiToday(){
 let nextAt=null,nextEv=null;
 function pickNext(){
  const now=Date.now();
- // 事件時間為台灣時間，明確標 +08:00 再與本機時間比對，任何時區都正確
- const up=events.map(e=>({e,at:new Date(e.date+'T'+e.time+':00+08:00').getTime()})).filter(x=>x.at>now).sort((a,b)=>a.at-b.at)[0];
+ const all=events.map(e=>({e,at:new Date(e.date+'T'+e.time+':00+08:00').getTime()})).sort((a,b)=>a.at-b.at);
+ const up=all.find(x=>x.at>now);
  nextAt=up?up.at:null;nextEv=up?up.e:null;
  if(!up)return;
+ const day=all.filter(x=>x.e.date===up.e.date);
  document.getElementById('next').style.display='flex';
- document.getElementById('nextWhat').innerHTML=(up.e.star?'<span class="star">★</span> ':'')+esc(up.e.title);
- document.getElementById('nextWhen').textContent=fmtDate(up.e.date)+' '+up.e.time+'（台灣時間）'+(up.e.session?' · '+up.e.session:'')+(up.e.estimated?' · 預估日期':'');
+ document.getElementById('nextWhat').innerHTML=fmtDate(up.e.date)+'（台灣時間）共 '+day.length+' 項';
+ document.getElementById('nextWhen').innerHTML=day.map(x=>'<div style="'+(x.at<=now?'opacity:.45':'')+'"><b>'+x.e.time+'</b> '+(x.e.star?'<span class="star">★</span> ':'')+esc(x.e.title)+(x.e.session?' · '+x.e.session:'')+(x.e.estimated?' · 預估日期':'')+(x.at<=now?' · 已公布':'')+'</div>').join('');
 }
 function tick(){
  if(nextAt===null)return;
