@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:02:00+08:00",
+ "updated_at": "2026-12-16T19:42:00+08:00",
  "timezone": "Asia/Taipei",
  "events": [
   {
@@ -220,6 +220,15 @@
   },
   {
    "date": "2026-12-18",
+   "time": "13:30",
+   "title": "富時台灣50指數調整生效（收盤後）",
+   "kind": "taiwan",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-18",
    "time": "22:30",
    "title": "美股四巫日（股指期貨/選擇權到期結算）",
    "kind": "market",
@@ -287,6 +296,15 @@
    "title": "初領失業金人數（截至12月19日當週）",
    "kind": "econ",
    "star": false,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "13:30",
+   "title": "摩台／富台結算日（12月契約）",
+   "kind": "taiwan",
+   "star": true,
    "session": "",
    "estimated": false
   },
@@ -616,6 +634,15 @@
   },
   {
    "date": "2027-01-28",
+   "time": "13:30",
+   "title": "摩台／富台結算日（1月契約）",
+   "kind": "taiwan",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-01-28",
    "time": "20:00",
    "title": "萬事達卡 MA 財報（Q4）",
    "kind": "earn",
@@ -685,7 +712,25 @@
    "star": false,
    "session": "",
    "estimated": false
+  },
+  {
+   "date": "2027-02-09",
+   "time": "06:00",
+   "title": "MSCI 季度調整公布（2月審核）",
+   "kind": "taiwan",
+   "star": true,
+   "session": "",
+   "estimated": false
+  },
+  {
+   "date": "2027-02-26",
+   "time": "13:30",
+   "title": "MSCI 調整尾盤執行（3/1生效）",
+   "kind": "taiwan",
+   "star": true,
+   "session": "",
+   "estimated": false
   }
  ],
- "checked_at": "2026-12-15T14:02:00+08:00"
+ "checked_at": "2026-12-16T19:42:00+08:00"
 }
