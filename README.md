@@ -6,4 +6,4 @@
 
 
 ## 每月更新
-每月 1 日檢查官方經濟數據日程（BLS、BEA、普查局、聯準會、ISM 等）、57 家公司財報日、台灣事件（央行、國安基金、台指期結算）與美股四巫日；`kind` 可用 `econ`／`earn`／`taiwan`／`market`，不可在每月重寫時遺漏台灣與美股事件，更新 `data.json`（含 `updated_at` 與 `checked_at`）後推上 repo，GitHub Pages 會自動重新部署。未經公司確認的財報日標 `estimated: true`。
+每月 1 日檢查官方經濟數據日程（BLS、BEA、普查局、聯準會、ISM 等）、57 家公司財報日、台灣事件（央行、國安基金、台指期結算）與美股四巫日。
