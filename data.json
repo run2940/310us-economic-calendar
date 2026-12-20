@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:02:07+08:00",
+  "updated_at": "2026-12-21T07:29:39+08:00",
   "timezone": "Asia/Taipei",
   "events": [
     {
@@ -246,9 +246,9 @@
       "estimated": false
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "time": "05:00",
-      "title": "SpaceX Starship 第16次試飛（備用日期 12/22、12/23 凌晨 05:00）",
+      "title": "SpaceX Starship 第16次試飛（12/21 取消，備用日期 12/23 凌晨 05:00）",
       "kind": "market",
       "star": true,
       "session": "",
@@ -786,5 +786,5 @@
       "estimated": false
     }
   ],
-  "checked_at": "2026-12-20T12:02:07+08:00"
+  "checked_at": "2026-12-21T07:29:39+08:00"
 }
