@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:29:39+08:00",
+  "updated_at": "2026-12-22T08:31:04+08:00",
   "timezone": "Asia/Taipei",
   "events": [
     {
@@ -252,7 +252,8 @@
       "kind": "market",
       "star": true,
       "session": "",
-      "estimated": false
+      "estimated": false,
+      "note": "結果：05:13 成功發射，助推器捕捉成功，24 顆 Starlink V3 部署完成；Ship 捕捉預計 12/23 03:45"
     },
     {
       "date": "2026-12-22",
@@ -786,5 +787,5 @@
       "estimated": false
     }
   ],
-  "checked_at": "2026-12-21T07:29:39+08:00"
+  "checked_at": "2026-12-22T08:31:04+08:00"
 }
