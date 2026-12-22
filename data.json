@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:50:59+08:00",
+  "updated_at": "2026-12-23T06:45:48+08:00",
   "timezone": "Asia/Taipei",
   "events": [
     {
@@ -253,7 +253,7 @@
       "star": true,
       "session": "",
       "estimated": false,
-      "note": "結果：05:13 成功發射，助推器捕捉成功，24 顆 Starlink V3 部署完成；Ship 捕捉預計 12/23 03:45"
+      "note": "結果：05:13 成功發射，助推器捕捉成功，24 顆 Starlink V3 部署完成；Ship 捕捉結果見 12/23 欄位"
     },
     {
       "date": "2026-12-22",
@@ -263,6 +263,16 @@
       "star": false,
       "session": "",
       "estimated": false
+    },
+    {
+      "date": "2026-12-23",
+      "time": "03:45",
+      "title": "SpaceX Starship Ship 捕捉結果",
+      "kind": "market",
+      "star": true,
+      "session": "",
+      "estimated": false,
+      "note": "結果：Ship 43 於 03:45 被 Starbase 塔架「筷子臂」成功捕捉，在軌約 22.5 小時、繞地球逾 14 圈；第16次試飛助推器與 Ship 雙雙回收，史上首次軌道級火箭完整回收回發射台，24 顆 Starlink V3 部署完成，任務成功。"
     },
     {
       "date": "2026-12-23",
@@ -787,5 +797,5 @@
       "estimated": false
     }
   ],
-  "checked_at": "2026-12-22T12:50:59+08:00"
+  "checked_at": "2026-12-23T06:45:48+08:00"
 }
