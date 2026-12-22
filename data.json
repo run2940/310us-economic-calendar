@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:45:48+08:00",
+  "updated_at": "2026-12-23T07:40:05+08:00",
   "timezone": "Asia/Taipei",
   "events": [
     {
@@ -312,17 +312,17 @@
     },
     {
       "date": "2026-12-23",
-      "time": "23:00",
-      "title": "新屋銷售（11月）",
+      "time": "21:30",
+      "title": "初領失業金人數（截至12月19日當週）",
       "kind": "econ",
       "star": false,
       "session": "",
       "estimated": false
     },
     {
-      "date": "2026-12-24",
-      "time": "21:30",
-      "title": "初領失業金人數（截至12月19日當週）",
+      "date": "2026-12-23",
+      "time": "23:00",
+      "title": "新屋銷售（11月）",
       "kind": "econ",
       "star": false,
       "session": "",
@@ -797,5 +797,5 @@
       "estimated": false
     }
   ],
-  "checked_at": "2026-12-23T06:45:48+08:00"
+  "checked_at": "2026-12-23T07:40:05+08:00"
 }
