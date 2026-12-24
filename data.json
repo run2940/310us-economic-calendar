@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:40:50+08:00",
+  "updated_at": "2026-12-24T14:54:56+08:00",
   "timezone": "Asia/Taipei",
   "events": [
     {
@@ -330,6 +330,24 @@
       "estimated": false
     },
     {
+      "date": "2026-12-25",
+      "time": "02:00",
+      "title": "美股提早收盤（聖誕夜，美東12/24 13:00收盤）",
+      "kind": "market",
+      "star": true,
+      "session": "",
+      "estimated": false
+    },
+    {
+      "date": "2026-12-25",
+      "time": "22:30",
+      "title": "美股休市（聖誕節）",
+      "kind": "market",
+      "star": true,
+      "session": "",
+      "estimated": false
+    },
+    {
       "date": "2026-12-28",
       "time": "21:30",
       "title": "商品貿易餘額初值（11月）",
@@ -362,6 +380,15 @@
       "title": "初領失業金人數（截至12月26日當週）",
       "kind": "econ",
       "star": false,
+      "session": "",
+      "estimated": false
+    },
+    {
+      "date": "2027-01-01",
+      "time": "22:30",
+      "title": "美股休市（元旦）",
+      "kind": "market",
+      "star": true,
       "session": "",
       "estimated": false
     },
@@ -479,6 +506,15 @@
       "title": "零售銷售（12月）",
       "kind": "econ",
       "star": false,
+      "session": "",
+      "estimated": false
+    },
+    {
+      "date": "2027-01-18",
+      "time": "22:30",
+      "title": "美股休市（馬丁路德金恩日）",
+      "kind": "market",
+      "star": true,
       "session": "",
       "estimated": false
     },
@@ -807,5 +843,5 @@
       "estimated": false
     }
   ],
-  "checked_at": "2026-12-24T07:40:50+08:00"
+  "checked_at": "2026-12-24T14:54:56+08:00"
 }
