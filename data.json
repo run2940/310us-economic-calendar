@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:54:56+08:00",
+  "updated_at": "2026-12-26T12:55:01+08:00",
   "timezone": "Asia/Taipei",
   "events": [
     {
@@ -380,6 +380,15 @@
       "title": "初領失業金人數（截至12月26日當週）",
       "kind": "econ",
       "star": false,
+      "session": "",
+      "estimated": false
+    },
+    {
+      "date": "2027-01-01",
+      "time": "09:00",
+      "title": "台股休市（元旦）",
+      "kind": "taiwan",
+      "star": true,
       "session": "",
       "estimated": false
     },
@@ -789,9 +798,28 @@
       "estimated": false
     },
     {
+      "date": "2027-02-01",
+      "time": "09:00",
+      "title": "台股封關日（春節前最後交易日）",
+      "kind": "taiwan",
+      "star": true,
+      "session": "",
+      "estimated": false,
+      "note": "2/2–2/3 無交易、僅辦理結算交割；2/4–2/10 春節休市，共 9 天無交易"
+    },
+    {
       "date": "2027-02-10",
       "time": "06:00",
       "title": "MSCI 季度調整公布（2月審核）",
+      "kind": "taiwan",
+      "star": true,
+      "session": "",
+      "estimated": false
+    },
+    {
+      "date": "2027-02-11",
+      "time": "09:00",
+      "title": "台股開紅盤（春節後開始交易）",
       "kind": "taiwan",
       "star": true,
       "session": "",
@@ -843,5 +871,5 @@
       "estimated": false
     }
   ],
-  "checked_at": "2026-12-24T14:54:56+08:00"
+  "checked_at": "2026-12-26T12:55:01+08:00"
 }
